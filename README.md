@@ -2,8 +2,8 @@
 
 > **少文字、强交互、真 3D、浅色清晰线条** —— 用 10 个可亲手拖拽参数的交互实验，把枯燥的积分公式还原成一眼看懂的几何动画。
 
-🚀 **在线体验（开启 GitHub Pages 后替换为你的链接）**：  
-`https://<你的用户名>.github.io/<你的仓库名>/`
+🚀 **在线体验**：  
+ https://l766774.github.io/Visual-aids-for-learning-math-and-physics/
 
 ---
 
