@@ -37,15 +37,6 @@
 
 ---
 
-## 🌐 如何部署到你自己的 GitHub Pages
-
-1. 上传本仓库到你的 GitHub（设为 **Public**）；
-2. 打开仓库 **Settings → Pages**；
-3. **Build and deployment** 选择 `Deploy from a branch`，分支选 `main`、目录选 `/ (root)`，点击 **Save**；
-4. 等待约 1 分钟即可获得可直接在电脑、手机与微信中访问的 `https://` 链接。
-
----
-
 ## 📄 开源协议
 
 基于 [MIT License](LICENSE) 开源，欢迎用于课堂演示、自学笔记与二次创作。
